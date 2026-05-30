@@ -1,0 +1,6 @@
+@SistemaCursos.API_HostAddress = http://localhost:5069
+
+GET {{SistemaCursos.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
